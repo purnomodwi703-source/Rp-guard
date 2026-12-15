@@ -1,0 +1,10 @@
+RP Guard report for node 0xccbff44e0f0329527feb0167bc8744d7d5aed3e9
+Score: 95/100  node_exists=True
+[OK] Withdrawal address is separate from node address: withdrawal=0xd2a4848a6644749e652c1d9398b5aa317f57395b
+[LOW] No dedicated RPL withdrawal address set: RPL rewards follow the primary withdrawal address.
+    -> Optional: set a dedicated RPL withdrawal address for separation.
+[INFO] Smoothing pool registration: registered=False
+[INFO] Minipool count: count=0
+[INFO] RPL stake (wei) check failed: execution reverted
+[INFO] ETH bonded (wei): 0 (0.0000)
+Could not verify (out of scope for read-only on-chain checks): fee recipient of each minipool/megapool; host exposure (open ports, SSH config); client versions and sync state
